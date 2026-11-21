@@ -1,5 +1,7 @@
 # Zen
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/zen&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/zen&ref=main&action=edit)
+
 Zen is Zen LM, the open model family from [Zoo Labs Foundation](https://zoo.ngo), a 501(c)(3)
 non-profit. Open weights across language, code, vision, audio and retrieval: run them anywhere, or
 call them on the Hanzo API.
