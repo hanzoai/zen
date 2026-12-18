@@ -23,6 +23,6 @@ elif command -v ollama &> /dev/null; then
   echo "Found Ollama. Running qwen2.5:7b..."
   ollama run qwen2.5:7b
 else
-  echo "No local runtime detected. Install llama.cpp, vLLM, or Ollama, or point your client to evo.local:8730"
+  echo "No local runtime detected. Install llama.cpp, vLLM, or Ollama, or point your client to https://api.hanzo.ai/v1"
   exit 1
 fi
